@@ -1,0 +1,6 @@
+{
+  "name": "the-open-table-club",
+  "deploy": {
+    "output_directory": "public"
+  }
+}
