@@ -1,6 +1,8 @@
 {
   "name": "the-open-table-club",
   "deploy": {
+    "install": "echo Skipping install for static site",
+    "build": "echo Skipping build for static site",
     "output_directory": "public"
   }
 }
